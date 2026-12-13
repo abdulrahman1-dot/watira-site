@@ -379,11 +379,12 @@ footer{padding-bottom:84px}
   <h1 id="title">عندك دعوة لمساحة على وتيرة</h1>
   <p id="what">مساحة يتشارك فيها أكثر من شخص، كل واحد ومهامه</p>
   <p id="bad" hidden>الرابط ناقص. اطلب من اللي دعاك يرسله مرة ثانية</p>
+  <p id="inapp" hidden>فاتح الرابط من داخل انستقرام أو تيك توك؟ الزر ممكن ما يفتح وتيرة من هنا. اضغط ⋯ فوق واختر الفتح في المتصفح (Safari)، أو انسخ الرابط تحت والصقه في وتيرة</p>
   <a class="mail" id="open" href="watira://join">افتح الدعوة في وتيرة</a>
   <h2>ما عندك وتيرة؟</h2>
   <p><a class="mail" href="https://apps.apple.com/app/id6821022797">حمّل وتيرة من App Store</a></p>
   <p id="how">لما تحمّله، افتح تبويب «مساحات خاصة» واضغط «عندك رابط دعوة؟» والصق هذا الرابط</p>
-  <p id="codebox">الكود: <span id="code" dir="ltr"></span> <button class="mail" id="copy" type="button" data-done="انسخ الرابط ✓">انسخ الرابط</button></p>
+  <p id="codebox"><button class="mail" id="copy" type="button" data-done="انسخ الرابط ✓">انسخ الرابط</button></p>
   <p lang="en" dir="ltr" id="en">You have an invite to a shared space on Watira. Open it in the app, or once you have Watira, paste this link under Spaces.</p>
 </main>
 <footer>
@@ -392,6 +393,6 @@ footer{padding-bottom:84px}
 </footer>
 </div>
 <script>(()=>{const b=document.querySelector('.mode'),r=document.documentElement;if(!b)return;b.addEventListener('click',()=>{const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=dark?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}})})();</script>
-<script>(()=>{const q=new URLSearchParams(location.search);const g=(q.get('g')||'').toLowerCase();const c=g||(q.get('c')||'').toLowerCase();const ok=/^[0-9a-f]{16}$/.test(c);const o=document.getElementById('open'),k=document.getElementById('code'),b=document.getElementById('copy');if(g){document.getElementById('title').textContent='عندك دعوة لقروب على وتيرة';document.getElementById('what').textContent='قروب يذاكرون فيه مع بعض، وكل واحد يشوف مبنى الثاني وهو ينبني';document.getElementById('how').textContent='لما تحمّله، افتح «مدينتي» ثم «مجتمعي» ثم «القروبات»، والصق هذا الرابط تحت «عندك رابط؟»';document.title='دعوة لقروب · وتيرة';document.getElementById('en').textContent='You have an invite to a study group on Watira. Open it in the app, or once you have Watira, paste this link under My City, then Community, then Groups.'}if(!ok){document.getElementById('bad').hidden=false;o.hidden=true;document.getElementById('codebox').hidden=true;return}o.href='watira://join?'+(g?'g=':'c=')+c;k.textContent=c;b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href).then(()=>{b.textContent=b.dataset.done})})})();</script>
+<script>(()=>{const q=new URLSearchParams(location.search);const g=(q.get('g')||'').toLowerCase();const c=g||(q.get('c')||'').toLowerCase();const ok=/^[0-9a-f]{16}$/.test(c);const o=document.getElementById('open'),b=document.getElementById('copy');if(g){document.getElementById('title').textContent='عندك دعوة لقروب على وتيرة';document.getElementById('what').textContent='قروب يذاكرون فيه مع بعض، وكل واحد يشوف مبنى الثاني وهو ينبني';document.getElementById('how').textContent='لما تحمّله، افتح «مدينتي» ثم «مجتمعي» ثم «أصحابي»، واضغط «عندي رابط» تحت «قروباتي» والصق هذا الرابط';document.title='دعوة لقروب · وتيرة';document.getElementById('en').textContent='You have an invite to a study group on Watira. Open it in the app, or once you have Watira, go to My city, then Community, then My friends, press I have a link under My groups and paste this link.'}if(!ok){document.getElementById('bad').hidden=false;o.hidden=true;document.getElementById('codebox').hidden=true;return}o.href='watira://join?'+(g?'g=':'c=')+c;if(/Instagram|FBAN|FBAV|FB_IAB|musical_ly|Bytedance|TikTok|Snapchat/i.test(navigator.userAgent))document.getElementById('inapp').hidden=false;const done=()=>{b.textContent=b.dataset.done};const old=()=>{const t=document.createElement('textarea');t.value=location.href;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()};b.addEventListener('click',()=>{if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(done,old);else old()})})();</script>
 </body>
 </html>
