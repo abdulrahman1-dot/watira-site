@@ -34,5 +34,38 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "screenshots": [
+    {
+      "src": "shots/city.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "مدينتك تكبر مع كل جلسة تركيز"
+    },
+    {
+      "src": "shots/tasks.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "مهامك وعاداتك لليوم، ونص المهمة محسوب"
+    },
+    {
+      "src": "shots/study.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "ذاكر مع أحد من أي مكان"
+    },
+    {
+      "src": "shots/dates.webp",
+      "sizes": "1920x1080",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "عدّ تنازلي لكل موعد"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  }
 }
