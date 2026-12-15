@@ -49,7 +49,7 @@
     (function () {
       addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.watiraInstall = e; dispatchEvent(new Event('watira-install')); });
       var app = matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: window-controls-overlay)').matches || document.referrer.indexOf('app-info:') === 0;
-      (app ? ["/app/_expo/static/js/web/__expo-metro-runtime-e61693ae33497368646febbbae1b21fe.js","/app/_expo/static/js/web/__common-121db50bc6e85dfa509a4b5b056176f0.js","/app/_expo/static/js/web/index-556144e695ef4742909c0cacfaf7d854.js"] : ["/app/gate.js"]).forEach(function (src) {
+      (app ? ["/app/_expo/static/js/web/__expo-metro-runtime-e61693ae33497368646febbbae1b21fe.js","/app/_expo/static/js/web/__common-121db50bc6e85dfa509a4b5b056176f0.js","/app/_expo/static/js/web/index-36a43bad4879237c9f96e51dc890a68d.js"] : ["/app/gate.js"]).forEach(function (src) {
         var s = document.createElement('script');
         s.src = src;
         s.async = false;
