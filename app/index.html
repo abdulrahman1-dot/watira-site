@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>وتيرة</title>
+    <meta name="description" content="وتيرة على لابتوبك: مهامك وعاداتك ومدينتك بنفس حسابك في الجوال" />
+    <meta name="theme-color" content="#EEE7DD" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1C1712" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="وتيرة على لابتوبك" />
+    <meta property="og:image" content="https://watiraapp.com/icon.png" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+        background: #eee7dd;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #1c1712;
+        }
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/app/favicon.ico"/>  <link rel="manifest" href="/app/manifest.webmanifest" />
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      وتيرة تحتاج JavaScript شغال في المتصفح. Watira needs JavaScript turned on.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/app/_expo/static/js/web/index-2516b9705b90131b25d8764a759dba32.js" defer></script>
+  <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/app/sw.js', { scope: '/app/' }));</script>
+  </body>
+</html>
