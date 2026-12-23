@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.dataset.os=(function(){var u=navigator.userAgent,t=navigator.maxTouchPoints||0;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&t>1))return'ios';if(/Android|HarmonyOS|HUAWEI|HONOR/i.test(u))return'soon';if(/Macintosh|Mac OS X/.test(u)){var r='';try{var g=document.createElement('canvas').getContext('webgl'),e=g&&g.getExtension('WEBGL_debug_renderer_info');r=e?String(g.getParameter(e.UNMASKED_RENDERER_WEBGL)):''}catch(x){}return/Intel|AMD|Radeon/i.test(r)?'desk':'mac'}return'desk'})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>وتيرة · ذاكر، وابنِ مدينتك</title>
 <meta name="description" content="كل دقيقة مذاكرة تبني مبنى في مدينتك، ومعها مهامك ومواعيدك ومساحاتك">
@@ -43,7 +44,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--gut)}
 header{display:flex;align-items:center;justify-content:space-between;min-height:72px;padding:10px 0}
 .brand{display:block;width:92px;color:var(--ink)}
-.brand svg,.big svg{display:block;width:100%;height:auto;overflow:visible}
+.brand svg{display:block;width:100%;height:auto;overflow:visible}
 body{position:relative}
 .lk-curve{position:absolute;inset:0 0 auto;z-index:-1;width:100%;height:200px;fill:none;stroke:var(--line);stroke-width:1.4;pointer-events:none}
 header nav{display:flex;align-items:center;gap:clamp(14px,4vw,28px)}
@@ -54,67 +55,6 @@ header nav{display:flex;align-items:center;gap:clamp(14px,4vw,28px)}
 :root[data-theme=dark] .mode .sun{display:block}
 :root[data-theme=dark] .mode .moon{display:none}
 header nav a{color:var(--sub);text-decoration:none;font-size:.9375rem;padding:8px 0}
-.pill{text-decoration:none;display:inline-block;padding:10px 24px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:700;font-size:1rem;line-height:1.6}
-.follow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;color:var(--mute);font-size:.9375rem}
-.follow a{padding:6px 0}
-
-.hero{padding:clamp(28px,6vw,72px) 0 0}
-.hero .lead{margin-top:18px;max-width:34rem;color:var(--sub);font-size:clamp(1.0625rem,2.2vw,1.25rem)}
-.hero .act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:26px}
-
-.try{margin-top:clamp(40px,7vw,72px);max-width:880px}
-.try .row{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px;padding-inline-end:16px}
-.try button{font:inherit;color:inherit;background:none;border:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.task{flex:1;min-width:0;display:flex;align-items:center;gap:14px;min-height:68px;padding:8px 12px;border-radius:14px;text-align:start;transition:transform .14s var(--ease-out)}
-.task:active{transform:scale(.985)}
-.task .stack{--d:44px}
-.task .title{font-weight:700;font-size:clamp(1.125rem,3vw,1.4rem);line-height:1.5;transition:color .18s ease}
-.try[data-s="3"] .task .title{color:var(--mute)}
-.later{flex:none;min-height:44px;padding:6px 16px;border:1px solid var(--line)!important;border-radius:999px;color:var(--sub)!important;font-size:.9375rem!important;white-space:nowrap;transition:transform .14s var(--ease-out),border-color .18s ease}
-.later:active{transform:scale(.97)}
-.later .b,.try[data-s="3"] .later .a{display:none}
-.try[data-s="3"] .later .b{display:inline}
-.say{margin-top:14px;min-height:3.7em;color:var(--sub)}
-.stack{position:relative;display:block;flex:none;width:var(--d);height:var(--d)}
-.stack svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;opacity:0;transform:scale(.9);transition:opacity .18s var(--ease-out),transform .18s var(--ease-out)}
-.try[data-s="0"] .mk0,.try[data-s="1"] .mk1,.try[data-s="2"] .mk2,.try[data-s="3"] .mk3{opacity:1;transform:none}
-[dir=ltr] .flip{transform:scaleX(-1);transform-origin:18px 18px}
-.week{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px clamp(20px,5vw,56px);margin-top:10px}
-.days{position:relative;display:flex;justify-content:space-between;align-items:center;list-style:none;margin:0;padding:0}
-.days::before{content:"";position:absolute;top:50%;inset-inline:18px;border-top:2px dashed var(--line)}
-.days li{position:relative;width:36px;height:36px}
-.days li>svg{display:block;width:100%;height:100%;overflow:visible}
-.days .today{width:48px;height:48px}
-.days .today .stack{--d:48px}
-.days .today small{position:absolute;top:100%;inset-inline:-20px;text-align:center;font-size:.8125rem;line-height:1.7;color:var(--mute)}
-.streak{display:flex;align-items:baseline;gap:8px;color:var(--sub);white-space:nowrap}
-.num{display:inline-grid;font-size:2.4rem;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
-.num i{grid-area:1/1;font-style:normal;transition:opacity .2s var(--ease-out),transform .2s var(--ease-out)}
-.num i+i,.try[data-s="1"] .num i:first-child,.try[data-s="2"] .num i:first-child{opacity:0;transform:translateY(.3em)}
-.try[data-s="1"] .num i+i,.try[data-s="2"] .num i+i{opacity:1;transform:none}
-
-section{margin-top:var(--gap)}
-.more{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(28px,6vw,80px);align-items:start}
-.more h2,.data h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.35}
-.more dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(24px,4vw,56px);margin:0}
-.more dl svg{display:block;width:30px;height:30px;margin-bottom:10px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.more dt{font-weight:700;font-size:1.1875rem;line-height:1.6}
-.more dd{margin:2px 0 0;color:var(--sub)}
-.more .trial{grid-column:2;color:var(--mute);font-size:.9375rem;max-width:40rem;padding-top:22px;border-top:1px solid var(--line)}
-.lines{display:grid}
-.lines p{grid-area:1/1;opacity:0;transition:opacity .7s var(--ease-out),transform .7s var(--ease-out),filter .7s var(--ease-out)}
-.lines p.on{opacity:1}
-.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-block:.3em;margin-block:-.3em}
-.w>span{display:inline-block}
-.burst{position:absolute;inset:0;pointer-events:none}
-.burst i{position:absolute;top:50%;left:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:var(--accent);opacity:0}
-.line p{font-weight:700;font-size:clamp(2rem,6.4vw,4.25rem);line-height:1.3;max-width:16em;text-wrap:balance}
-.data{max-width:34rem;margin-inline-start:auto}
-.data p{margin-top:12px;color:var(--sub)}
-.data a{display:inline-block;margin-top:14px;padding:6px 0}
-.end{display:grid;justify-items:center;gap:26px;text-align:center}
-.big{width:min(340px,72%);color:var(--ink)}
-.end .lk-chips{width:min(400px,100%)}
 
 main.doc{max-width:42rem;padding:clamp(20px,5vw,56px) 0 0}
 main.doc h1{font-size:clamp(2rem,6.5vw,3.25rem);line-height:1.3}
@@ -132,248 +72,14 @@ footer a{color:var(--sub);text-decoration:none;padding:6px 0}
 
 @media (hover:hover) and (pointer:fine){
   header nav a:hover,footer a:hover,.mode:hover{color:var(--ink)}
-  .task:hover .title{color:var(--link)}
-  .later:hover{border-color:var(--accent)!important}
   .mail:hover{background:var(--accent)}
 }
-@media (max-width:760px){
-  .more{grid-template-columns:1fr}
-  .more .trial{grid-column:1}
-  .week{grid-template-columns:1fr}
-  .streak{order:-1}
-  .days li{width:30px;height:30px}
-  .days .today{width:42px;height:42px}
-  .days .today .stack{--d:42px}
-  .days::before{inset-inline:15px}
-  .try .row{flex-wrap:wrap;padding-inline-end:8px}
-  .later{margin-inline-start:auto}
-}
-@media (max-width:560px){.t-states .three{display:none}}
+/* moving between the pages, and to a part of one, is a glide and not a jump */
 @media (prefers-reduced-motion:no-preference){
-  .rise{animation:rise .7s var(--ease-out) both;animation-delay:calc(var(--i,0)*60ms)}
-  .w>span{animation:up .9s var(--ease-out) both;animation-delay:calc(var(--i,0)*110ms)}
-  .try[data-s="2"] .task .mk2{animation:pop .42s var(--ease-out)}
-  .try[data-s="2"] .burst i{animation:burst .65s var(--ease-out)}
-  .lines p{transform:translateY(.45em);filter:blur(10px)}
-  .lines p.on{transform:none;filter:none}
-  .lines p.off{transform:translateY(-.45em)}
-  .js .more h2,.js .more .trial,.js .more dl>div,.js .data>*{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out);transition-delay:calc(var(--n,0)*80ms)}
-  .js .in.more h2,.js .in.more .trial,.js .in.more dl>div,.js .in.data>*{opacity:1;transform:none}
-  .js .line .lines{opacity:0;transition:opacity 1s var(--ease-out)}
-  .js .in.line .lines{opacity:1}
-  .js .end:not(.in) .big svg>*,.js .end:not(.in) .pill,.js .end:not(.in) .lk-chips{opacity:0}
-  .js .end.in .big svg>*{animation:fade .5s var(--ease-out) both;animation-delay:calc(var(--k)*80ms)}
-  .end .big svg>:nth-child(2){--k:0}.end .big svg>:nth-child(3){--k:6}.end .big svg>:nth-child(4){--k:7}.end .big svg>:nth-child(5){--k:10}.end .big svg>:nth-child(6){--k:11}.end .big svg>:nth-child(7),.end .big svg>:nth-child(8){--k:22}
-  .js .end.in .big .dot{transform-box:fill-box;transform-origin:center;animation:pop .5s var(--ease-out) 1.6s both}
-  .js .end.in .big .dot+.dot{animation-delay:1.75s}
-  .js .end.in .big .halo{animation:fade .9s ease 1.9s both,breathe 2.8s ease-in-out 2.8s infinite alternate}
-  .js .end.in .pill,.js .end.in .lk-chips{animation:rise .7s var(--ease-out) 2.2s both}
-  .js .end.in .lk-chips{animation-delay:2.35s}
+  html{scroll-behavior:smooth}
+  @view-transition{navigation:auto}
 }
-@media (prefers-reduced-motion:reduce){.stack svg,.num i,.task,.later,.mail{transform:none!important}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-@keyframes breathe{from{opacity:.5}}
-@keyframes up{from{transform:translateY(115%)}}
-@keyframes fade{from{opacity:0}}
-@keyframes pop{0%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.14)}}
-@keyframes draw{from{opacity:1;stroke-dashoffset:420}to{opacity:1;stroke-dashoffset:0}}
-@keyframes burst{0%{opacity:1;transform:none}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.4)}}
-/* the bold layer: a centred opening with the app's marks adrift around it */
-.hero{position:relative;text-align:center;padding-top:clamp(44px,9vw,110px)}
-html,body{overflow-x:clip}
-.hero>*{position:relative}
-.hero .lead{margin-inline:auto;font-size:clamp(1.125rem,2.4vw,1.4rem)}
-.hero .act{justify-content:center}
-.try{margin-inline:auto;text-align:start}
-.sky{position:absolute!important;inset:0 0 auto;height:min(78vh,640px);pointer-events:none}
-.sky span{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);margin:calc(var(--s)/-2);translate:calc(var(--mx,0)*var(--z)*26px) calc(var(--my,0)*var(--z)*26px);transition:translate .6s var(--ease-out)}
-.sky svg{display:block;width:100%;height:100%;overflow:visible;rotate:var(--r)}
-.story p{font-weight:700;font-size:clamp(1.9rem,5.8vw,4rem);line-height:1.45;max-width:19em;margin-inline:auto;text-align:center;text-wrap:balance}
-.more{display:block}
-.more h2{text-align:center;font-size:clamp(1.9rem,5vw,3.25rem);margin-bottom:clamp(28px,5vw,52px)}
-.duo h2{text-align:center;font-size:clamp(1.9rem,5vw,3.25rem);margin-bottom:clamp(28px,5vw,52px)}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.feat{display:flex;flex-direction:column;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:28px}
-.feat .txt{padding:26px 28px 6px}
-.feat h3{font-size:clamp(1.4rem,2.6vw,1.75rem);line-height:1.45}
-.feat p{color:var(--sub);margin-top:6px;max-width:30em}
-.feat ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
-.feat li{padding:4px 14px;border-radius:999px;border:1px solid var(--line);color:var(--sub);font-size:.875rem;line-height:1.7}
-.feat .shots{position:relative;display:flex;justify-content:center;margin-top:auto;padding:30px 28px 0;height:clamp(300px,34vw,420px);overflow:hidden}
-.ph{margin:0;width:min(62%,250px);border:7px solid #0B0907;border-bottom:0;border-radius:38px 38px 0 0;overflow:hidden;background:#0B0907;box-shadow:0 24px 60px rgba(54,33,8,.22);align-self:flex-start;transition:transform .5s var(--ease-out)}
-.ph img{display:block;width:100%;height:auto;border-radius:31px 31px 0 0}
-.two .ph{position:relative;z-index:1;margin-inline-end:-18%;transform:translateY(0)}
-.two .ph.back{z-index:0;margin:46px 0 0;margin-inline-end:0;transform:rotate(4deg)}
-[dir=rtl] .two .ph.back{transform:rotate(-4deg)}
-@media (hover:hover){.feat:hover .ph{transform:translateY(-8px)}.feat:hover .ph.back{transform:rotate(-4deg) translateY(-14px)}}
-@media (max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){.ph{transition:none}}
-.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.tile{grid-column:span 2;display:flex;flex-direction:column;gap:4px;overflow:hidden;min-height:320px;padding:22px 24px 26px;background:var(--card);border:1px solid var(--line);border-radius:28px}
-.t-states{grid-column:span 4}
-.tile .art{flex:1;display:grid;place-items:center;min-height:180px;margin-bottom:10px}
-.tile h3{font-size:1.3rem;line-height:1.5}
-.tile p{color:var(--sub);font-size:.975rem}
-.tile svg{display:block;overflow:visible}
-.three{display:flex;gap:clamp(18px,5vw,56px)}
-.three span{display:grid;justify-items:center;gap:10px}
-.three svg{width:clamp(64px,11vw,104px);height:auto}
-.three small{font-size:.9rem;color:var(--mute)}
-.keep{display:grid;justify-items:center;gap:14px}
-.keep ol,.card ol{display:flex;gap:8px;list-style:none;margin:0;padding:0}
-.keep li{position:relative;width:34px;height:34px}
-.keep li svg{position:absolute;inset:0;width:100%;height:100%}
-.keep b{font-size:3.4rem;line-height:1;color:var(--link)}
-.note{display:flex;align-items:center;gap:12px;width:min(100%,290px);padding:12px 14px;border-radius:20px;background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 30px -18px rgba(0,0,0,.55);text-align:start}
-.note img{border-radius:10px;flex:none}
-.note div{display:grid;min-width:0}
-.note b{font-size:.9rem;line-height:1.5}
-.note span{font-size:.85rem;line-height:1.6;color:var(--sub)}
-.card{display:grid;justify-items:center;gap:8px;width:150px;padding:16px 12px 14px;border-radius:20px;background:#1C1712;color:#EEE7DD;border:1px solid #40362C;rotate:-6deg;box-shadow:0 22px 36px -22px rgba(0,0,0,.7)}
-.card .logo{width:74px}
-.card .logo svg{width:100%;height:auto}
-.card>svg{width:64px;height:64px}
-.card li{width:15px;height:15px}
-.card li svg{width:100%;height:100%}
-.card span{font-size:.7rem;color:#C9B9A3}
-.bars{display:flex;align-items:flex-end;gap:10px;height:150px}
-.bars i{width:18px;height:var(--h);border-radius:9px;background:var(--line);transform-origin:bottom}
-.bars i:last-child{background:var(--accent)}
-.more .trial{max-width:none;text-align:center;border:0;padding-top:28px}
-.dock{position:fixed;inset-inline:0;bottom:16px;z-index:5;display:flex;justify-content:center;pointer-events:none;opacity:0;transition:opacity .4s ease}
-body:has(.story.in) .dock{opacity:1}
-.dock a{pointer-events:auto;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.9rem;font-weight:700;box-shadow:0 12px 30px -14px rgba(0,0,0,.55)}
-.dock i{width:9px;height:9px;border-radius:50%;background:var(--accent)}
-body:has(.end.in) .dock{opacity:0}
-footer{padding-bottom:84px}
-/* the app's own screen in a phone that runs off the bottom of its tile */
-.t-states{padding-bottom:0}
-.t-states h3{order:-2}
-.t-states p{order:-1}
-.t-states .art{display:flex;align-items:flex-end;justify-content:center;gap:clamp(24px,7vw,84px);min-height:0;margin:22px 0 0}
-.t-states .three{flex-direction:column;align-self:center;gap:20px;padding-bottom:22px}
-.t-states .three span{grid-auto-flow:column;justify-content:start;align-items:center;gap:14px}
-.t-states .three svg{width:54px}
-.phone{flex:none;display:flex;flex-direction:column;gap:9px;width:240px;height:322px;padding:11px 14px 0;overflow:hidden;text-align:start;background:var(--paper);border:7px solid #0B0907;border-bottom:0;border-radius:38px 38px 0 0;box-shadow:0 0 0 1px #5E5145,0 -24px 50px -34px rgba(0,0,0,.7)}
-.phone .isl{align-self:center;flex:none;width:76px;height:21px;border-radius:12px;background:#000}
-.phone .top{display:flex;align-items:center;justify-content:space-between}
-.phone .lg{width:64px;color:var(--ink)}
-.phone .lg svg{width:100%;height:auto}
-.ring{flex:none;width:40px;height:40px}
-.phone b{display:block;font-size:.95rem;line-height:1.45}
-.phone small{display:block;font-size:.66rem;line-height:1.6;color:var(--sub)}
-.phone .tabs{display:flex;gap:4px;padding:3px;border-radius:11px;background:var(--card);font-size:.62rem;line-height:1.7;color:var(--mute)}
-.phone .tabs span{flex:1;padding:2px 0;border-radius:8px;text-align:center}
-.phone .tabs span:first-child{background:var(--paper);color:var(--ink);font-weight:700}
-.rw{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:13px;background:var(--card);border:1px solid var(--line);font-size:.74rem;line-height:1.5;font-weight:700}
-.rw svg{flex:none;width:22px;height:22px}
-.t-widgets{grid-column:span 6;flex-direction:row;align-items:flex-end;justify-content:space-between;padding-bottom:0!important;gap:clamp(22px,5vw,72px);min-height:0;padding:clamp(22px,4vw,44px)}
-.t-widgets .txt{flex:1;align-self:center;padding-bottom:clamp(22px,4vw,44px)}
-.card{--paper:#1C1712;--line:#40362C;--ink:#EEE7DD}
-/* a phone's home screen with the widgets on it, running off the bottom of its tile like the phone above */
-.hs{flex:none;display:flex;flex-direction:column;gap:12px;width:270px;height:404px;padding:11px 14px 0;overflow:hidden;text-align:start;color:#EEE7DD;border:7px solid #0B0907;border-bottom:0;border-radius:38px 38px 0 0;box-shadow:0 0 0 1px #5E5145,0 -24px 50px -34px rgba(0,0,0,.7);background:radial-gradient(150% 90% at 18% 0%,#B8683F 0%,#6E3C23 36%,#2B1B11 76%,#1C1712 100%);--paper:#241C16;--line:#4D4034;--ink:#EEE7DD}
-.hs{position:relative}
-.hs>*{position:relative}
-.hs .orn{position:absolute;inset:0;width:100%;height:100%;opacity:.62;pointer-events:none}
-.hs .isl{align-self:center;flex:none;width:76px;height:21px;border-radius:12px;background:#000}
-.wd{padding:12px 13px;border-radius:22px;background:rgba(30,24,19,.95);border:1px solid rgba(255,255,255,.08);box-shadow:0 12px 22px -14px #000}
-.wd.m{display:grid;gap:6px}
-.wd .hd{display:flex;align-items:center;justify-content:space-between}
-.wd .hd b{font-size:.82rem;line-height:1.4}
-.wd .hd .ring{width:26px;height:26px}
-.wd .r{display:flex;align-items:center;gap:8px;font-size:.72rem;line-height:1.5;font-weight:700}
-.wd .r svg{flex:none;width:16px;height:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.wd.s{display:grid;align-content:space-between;justify-items:start;aspect-ratio:1}
-.wd .n{font-size:2.3rem;line-height:1;color:#D08A5C}
-.wd small{font-size:.64rem;line-height:1.4;color:#C9B9A3}
-.wd ol{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-.wd li{width:11px;height:11px}
-.wd li svg{width:100%;height:100%}
-.wd.c{align-content:center;justify-items:center;gap:6px}
-.wd.c .ring{width:64px;height:64px}
-.apps{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center}
-.apps span{display:grid;justify-items:center;gap:3px}
-.apps i,.apps img{display:block;width:44px;height:44px;border-radius:11px;background:rgba(255,255,255,.14)}
-.apps small{font-size:.56rem;line-height:1.5;color:#EEE7DD}
-.t-widgets h3{font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.4}
-.tag{display:inline-block;margin-bottom:10px;padding:1px 13px;border-radius:999px;border:1px solid var(--line);color:var(--link);font-size:.8rem;font-weight:700}
-@media (max-width:860px){
-  .t-widgets{flex-direction:column;align-items:stretch;text-align:start}
-  .t-widgets .txt{align-self:stretch;padding-bottom:0}
-  .hs{align-self:center}
-  .tile,.t-states{grid-column:span 6;min-height:0}
-  .sky span:nth-child(5n+4),.sky span:nth-child(5n+5){display:none}
-  .sky span{width:calc(var(--s)*.62);height:calc(var(--s)*.62);opacity:.85}
-  .sky span:nth-child(-n+5){left:calc(var(--x)*.35)}
-  .sky span:nth-child(n+6){left:calc(100% - (100% - var(--x))*.35)}
-}
-@media (prefers-reduced-motion:no-preference){
-  .sky span{animation:pop .7s var(--ease-out) both;animation-delay:calc(var(--i)*70ms + .2s)}
-  .sky svg{animation:drift var(--d) ease-in-out infinite alternate}
-  .js .in.more .hs .wd{animation:land .8s var(--ease-out) both;animation-delay:calc(.5s + var(--w,0)*.14s)}
-  .hs .orn{animation:drift 9s ease-in-out infinite alternate}
-  .hs .two .wd:first-child{--w:1}
-  .hs .two .wd+.wd{--w:2}
-  .three span,.rw{animation:turn 3.6s var(--ease-in-out) infinite;animation-delay:calc(var(--n)*1.2s)}
-  .keep .swap svg+svg{opacity:0;animation:swap 4s ease-in-out infinite}
-  .keep .swap svg:first-child{animation:swap 4s ease-in-out infinite reverse}
-  .note{animation:drop 5s var(--ease-out) infinite}
-  .card{animation:sway 5s ease-in-out infinite alternate}
-  .bars i{animation:grow 2.8s var(--ease-in-out) infinite alternate;animation-delay:calc(var(--n)*.12s)}
-  .dock i{animation:breathe 1.4s ease-in-out infinite alternate}
-  .js .more .tile{opacity:0;transform:translateY(28px) scale(.97);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
-  .js .in.more .tile{opacity:1;transform:none}
-  .js .more .tile:nth-child(2){transition-delay:.08s}.js .more .tile:nth-child(3){transition-delay:.16s}.js .more .tile:nth-child(4){transition-delay:.24s}.js .more .tile:nth-child(5){transition-delay:.32s}
-  .js .story span{opacity:.14;transition:opacity .55s var(--ease-out);transition-delay:calc(var(--k)*75ms + .15s)}
-  .js .in.story span{opacity:1}
-}
-@keyframes drift{from{translate:0 -9px}to{translate:0 11px}}
-@keyframes turn{0%,26%,100%{opacity:.5;transform:none}8%,18%{opacity:1;transform:scale(1.06)}}
-@keyframes swap{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
-@keyframes drop{0%{opacity:0;transform:translateY(-70px)}12%,78%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateY(-16px)}}
-@keyframes sway{from{rotate:-7deg;translate:0 4px}to{rotate:-3deg;translate:0 -6px}}
-@keyframes land{from{opacity:0;transform:translateY(-18px) scale(.94)}}
-@keyframes grow{from{transform:scaleY(.35)}}
-/* the layout pass: the opening fits a laptop screen with the task in view, the tiles keep a rhythm
-   (wide and narrow, two halves, narrow and wide), and every block sits on the page's own two edges */
-.wrap{max-width:1200px}
-.hero{margin-top:clamp(36px,6vw,72px);padding-top:clamp(44px,8vh,84px)}
-.try{margin-top:clamp(28px,5vh,64px)}
-.story{margin-top:clamp(64px,9vw,112px)}
-.bento{gap:clamp(12px,1.6vw,20px)}
-.tile{grid-column:span 3}
-.t-states{grid-column:span 4}
-.t-later,.t-stats{grid-column:span 2}
-.t-widgets{grid-column:span 4;gap:clamp(20px,3vw,40px);padding:clamp(22px,3vw,36px)}
-.t-widgets .txt{padding-bottom:clamp(22px,3vw,36px)}
-.t-widgets h3{font-size:clamp(1.4rem,2.4vw,1.8rem)}
-.more .trial{max-width:38rem;margin-inline:auto}
-.line{text-align:center}
-.line p{margin-inline:auto}
-.data{max-width:none;margin-inline:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px clamp(28px,6vw,80px);align-items:start;padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
-.data h2{grid-row:span 2}
-.data p{margin-top:0;max-width:36rem}
-.data a{justify-self:start;margin-top:4px}
-.end{margin-top:calc(var(--gap)*1.15)}
-@media (max-width:1000px){
-  .t-states,.t-widgets{grid-column:span 6}
-  .t-later,.t-stats{grid-column:span 3}
-}
-@media (max-width:860px){.tile{min-height:300px}.t-states,.t-widgets{min-height:0}}
-@media (max-width:760px){
-  .data{grid-template-columns:1fr}
-  .data h2{grid-row:auto}
-}
-@media (max-width:560px){.tile,.t-later,.t-stats{grid-column:span 6;min-height:0}}
-.tile{transition:translate .35s var(--ease-out),border-color .35s ease}
-@media (prefers-reduced-motion:no-preference){
-  .js .more .tile:nth-child(n){transition:opacity .8s var(--ease-out),transform .8s var(--ease-out),translate .35s var(--ease-out),border-color .35s ease;transition-delay:var(--dl,0s),var(--dl,0s),0s,0s}
-  .js .more .tile:nth-child(2){--dl:.08s}.js .more .tile:nth-child(3){--dl:.16s}.js .more .tile:nth-child(4){--dl:.24s}.js .more .tile:nth-child(5){--dl:.32s}
-}
-@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
-  .tile:hover{translate:0 -4px;border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
-}
+@media (prefers-reduced-motion:reduce){.mail{transform:none!important}}
 
 .links{max-width:428px;margin:0 auto;line-height:1.6}
 .links h1,.top h1,.pp-state h1{margin:22px 4px 0;font-size:clamp(1.75rem,8vw,2.25rem);line-height:1.3;color:var(--ink)}
@@ -397,9 +103,6 @@ footer{padding-bottom:84px}
 .lk-tx b{font-size:1.0625rem;line-height:1.5}
 .lk-tx small{color:var(--mute);font-size:.875rem;line-height:1.5}
 .lk-go{margin-inline-start:auto;flex:none;padding:7px 15px;border-radius:12px;background:var(--accent);color:#F7F2EA;font-size:.875rem;font-weight:700;line-height:1.4}
-.lk-soonmsg{display:none}
-:root[data-os=soon] .lk-soonmsg{display:block}
-:root[data-os=soon] .lk-gomsg{display:none}
 .lk-later{min-height:62px;border:1.5px dashed var(--line);color:var(--sub)}
 .lk-later .lk-ic{width:40px;height:40px;border:1.6px dashed var(--mute);color:var(--mute)}
 .lk-later .lk-ic svg{width:20px;height:20px}
@@ -411,11 +114,10 @@ footer{padding-bottom:84px}
 .lk-chips a:active{transform:scale(.96)}
 @media (max-width:400px){.lk-chips a{gap:5px;font-size:.875rem}.lk-chips svg{width:18px;height:18px}}
 @media (hover:hover){.lk-row:hover,.lk-chips a:hover{border-color:var(--accent)}}
-@media (prefers-reduced-motion:no-preference){
-  .links>*{animation:rise .55s var(--ease-out) both}
-  .links>:nth-child(2){animation-delay:.06s}.links>:nth-child(3){animation-delay:.1s}.links>:nth-child(4){animation-delay:.14s}.links>:nth-child(5){animation-delay:.18s}.links>:nth-child(6){animation-delay:.22s}.links>:nth-child(7){animation-delay:.26s}.links>:nth-child(n+8){animation-delay:.3s}
-  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-}
+:is(:root[data-os=ios] [data-for=ios],:root[data-os=mac] [data-for=mac],:root[data-os=desk] [data-for=desk],:root[data-os=soon] [data-for=soon]){border-color:var(--accent)}
+:is(:root[data-os=ios] [data-for=ios],:root[data-os=mac] [data-for=mac],:root[data-os=desk] [data-for=desk],:root[data-os=soon] [data-for=soon]) .lk-tx b:after{content:"جهازك";margin-inline-start:8px;padding:1px 9px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--link);font-size:.75rem}
+:root[lang=en] [data-for] .lk-tx b:after{content:"This device"!important}
+:is(:root[data-os=ios] .lk-row:not([data-for=ios]),:root[data-os=mac] .lk-row:not([data-for=mac]),:root[data-os=desk] .lk-row:not([data-for=desk])) .lk-go{background:none;box-shadow:inset 0 0 0 1.4px var(--line);color:var(--link)}
 
 [hidden]{display:none!important}
 .pp-plans{display:grid;gap:10px;margin:0;padding:0;border:0}
@@ -472,27 +174,130 @@ form{display:grid;gap:10px;margin:0}
 :root[data-load] #in,:root[data-load] #who{opacity:.5;pointer-events:none}
 @media (prefers-reduced-motion:no-preference){.pp-ring{animation:spin 2.6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
 
-.top{line-height:1.6;display:grid;gap:0;padding-bottom:8px}
+.try{margin-top:22px;max-width:880px}
+.try .row{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:8px;padding-inline-end:16px}
+.try button{font:inherit;color:inherit;background:none;border:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.task{flex:1;min-width:0;display:flex;align-items:center;gap:14px;min-height:68px;padding:8px 12px;border-radius:14px;text-align:start;transition:transform .14s var(--ease-out)}
+.task:active{transform:scale(.985)}
+.task .stack{--d:44px}
+.task .title{font-weight:700;font-size:clamp(1.125rem,3vw,1.4rem);line-height:1.5;transition:color .18s ease}
+.try[data-s="3"] .task .title{color:var(--mute)}
+.later{flex:none;min-height:44px;padding:6px 16px;border:1px solid var(--line)!important;border-radius:999px;color:var(--sub)!important;font-size:.9375rem!important;white-space:nowrap;transition:transform .14s var(--ease-out),border-color .18s ease}
+.later:active{transform:scale(.97)}
+.later .b,.try[data-s="3"] .later .a{display:none}
+.try[data-s="3"] .later .b{display:inline}
+.say{margin-top:14px;min-height:3.5em;color:var(--sub)}
+.stack{position:relative;display:block;flex:none;width:var(--d);height:var(--d)}
+.stack svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;opacity:0;transform:scale(.9);transition:opacity .18s var(--ease-out),transform .18s var(--ease-out)}
+.try[data-s="0"] .mk0,.try[data-s="1"] .mk1,.try[data-s="2"] .mk2,.try[data-s="3"] .mk3{opacity:1;transform:none}
+[dir=ltr] .flip{transform:scaleX(-1);transform-origin:18px 18px}
+.week{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px clamp(20px,5vw,56px);margin-top:10px}
+.days{position:relative;display:flex;justify-content:space-between;align-items:center;list-style:none;margin:0;padding:0}
+.days::before{content:"";position:absolute;top:50%;inset-inline:18px;border-top:2px dashed var(--line)}
+.days li{position:relative;width:36px;height:36px}
+.days li>svg{display:block;width:100%;height:100%;overflow:visible}
+.days .today{width:48px;height:48px}
+.days .today .stack{--d:48px}
+.days .today small{position:absolute;top:100%;inset-inline:-20px;text-align:center;font-size:.8125rem;line-height:1.7;color:var(--mute)}
+.streak{display:flex;align-items:baseline;gap:8px;color:var(--sub);white-space:nowrap}
+.num{display:inline-grid;font-size:2.4rem;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
+.num i{grid-area:1/1;font-style:normal;transition:opacity .2s var(--ease-out),transform .2s var(--ease-out)}
+.num i+i,.try[data-s="1"] .num i:first-child,.try[data-s="2"] .num i:first-child{opacity:0;transform:translateY(.3em)}
+.try[data-s="1"] .num i+i,.try[data-s="2"] .num i+i{opacity:1;transform:none}
+.burst{position:absolute;inset:0;pointer-events:none}
+.burst i{position:absolute;top:50%;left:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:var(--accent);opacity:0}
+.top{line-height:1.6;display:grid}
+.top .lk-lead{max-width:26rem}
 .lk-free b{color:var(--link)}
 a.lk-free{text-decoration:none}
-.top .pp-get{margin:0}
+.dl{display:none!important}
+:root:not([data-os]) .dl-any,:root[data-os=ios] .dl-ios,:root[data-os=mac] .dl-mac,:root[data-os=desk] .dl-desk{display:flex!important}
+:root[data-os=soon] .dl-soon{display:grid!important}
+.act{margin-top:20px;max-width:26rem}
+.act .dl-soon{gap:12px;padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.act .dl-soon p{color:var(--sub);font-size:.9375rem}
+.under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 16px;margin:12px 4px 0;color:var(--mute);font-size:.875rem}
+.under a{padding:6px 0}
+.rate b{color:var(--ink)}
+.rate i{font-style:normal;color:var(--sand)}
+.qr{display:none}
+.sec{margin-top:clamp(52px,8vw,104px)}
+.sec>h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.35;margin:0 4px}
+.sec>.sub{margin:4px 4px 0;color:var(--sub)}
+.shots-sec{margin-top:30px}
+.shots-sec .lk-shots img{width:200px}
+.steps{list-style:none;display:grid;gap:10px;margin:18px 0 0;padding:0}
+.steps li{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line);line-height:1.6}
+.steps i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--link);font-style:normal;font-weight:700}
+.steps b{display:block;font-size:1.0625rem}
+.steps span{color:var(--sub);font-size:.9375rem}
+.cmp{display:grid;gap:12px;margin-top:18px}
+.cmp article{display:flex;flex-direction:column;padding:20px;border-radius:22px;background:var(--card);border:1px solid var(--line);line-height:1.6}
+.cmp article.pro{border:1.5px solid var(--accent)}
+.cmp h3{font-size:1.0625rem;color:var(--sub)}
+.cmp .p{font-weight:700;font-size:1.5rem;line-height:1.4}
+.cmp small{color:var(--mute);font-size:.875rem}
+.cmp .pp-get{margin:14px 0 0;padding:0}
+.cmp .free li:before{background:none;border:1.8px solid var(--mute)}
+.cmp .foot{margin-top:auto;padding-top:16px;color:var(--mute);font-size:.875rem}
+.faq{margin-top:12px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:10px 4px;font-weight:700;line-height:1.6;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";flex:none;width:9px;height:9px;margin-inline-end:4px;border:solid var(--mute);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .2s var(--ease-out)}
+.faq details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.faq p{padding:0 4px 18px;max-width:44rem;color:var(--sub);line-height:1.75}
 .g2{display:grid;gap:10px}
-.sec{margin-top:clamp(44px,7vw,88px)}
-.sec>h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.35;margin:0 4px 14px}
-.hero h2{font-size:clamp(2.7rem,min(10.5vw,13vh),6.5rem);line-height:1.2}
-@media (min-width:760px){.g2{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g2.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dock{position:fixed;inset-inline:0;bottom:calc(14px + env(safe-area-inset-bottom));z-index:5;display:flex;justify-content:center;pointer-events:none;opacity:0;translate:0 12px;visibility:hidden;transition:opacity .25s ease,translate .25s var(--ease-out),visibility .25s}
+.dock.on{opacity:1;translate:0 0;visibility:visible}
+.dock .pp-btn{pointer-events:auto;width:auto;min-width:min(20rem,86vw);min-height:50px;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.dock .dl-soon{display:none!important}
+@media (max-width:760px){
+  .week{grid-template-columns:1fr}
+  .streak{order:-1}
+  .days li{width:30px;height:30px}
+  .days .today{width:42px;height:42px}
+  .days .today .stack{--d:42px}
+  .days::before{inset-inline:15px}
+  .try .row{flex-wrap:wrap;padding-inline-end:8px}
+  .later{margin-inline-start:auto}
+}
+@media (max-width:899px){.tp-more{display:none}}
+@media (min-width:760px){
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g2.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .cmp{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .cmp article{padding:26px 28px}
+}
 @media (min-width:900px){
   .top{grid-template-columns:minmax(0,1fr) minmax(0,440px);grid-template-areas:"head shop" "more shop";grid-template-rows:auto 1fr;column-gap:clamp(40px,7vw,104px);padding-top:clamp(18px,5vh,56px)}
   .tp-head{grid-area:head}.tp-shop{grid-area:shop}.tp-more{grid-area:more;padding-top:14px}
+  .top.get{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"head shop";align-items:center}
   .top h1{margin-top:8px;font-size:clamp(3rem,5.4vw,4.6rem);line-height:1.2}
-  .top .lk-lead{margin-top:10px;font-size:1.25rem}
+  .top .lk-lead{margin-top:10px;max-width:32rem;font-size:1.25rem}
   .top .lk-free{margin-top:20px;font-size:1rem}
   .tp-shop>.lk-lab:first-child{margin-top:0}
-  .sec .lk-shots{overflow:visible;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-  .sec .lk-shots img{width:100%}
+  .act{margin-top:28px}
+  .qr{display:grid;justify-items:center;padding:22px 26px 18px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-align:center;line-height:1.6}
+  .qr svg{width:148px;height:148px;padding:12px;margin-bottom:12px;border-radius:16px;background:#fff}
+  .qr small{color:var(--mute);font-size:.875rem}
+  .shots-sec{margin-top:clamp(40px,7vh,72px)}
+  .shots-sec .lk-shots{overflow:visible;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:0;padding:0}
+  .shots-sec .lk-shots img{width:100%}
 }
+@media (hover:hover) and (pointer:fine){
+  .task:hover .title{color:var(--link)}
+  .later:hover{border-color:var(--accent)!important}
+  .faq summary:hover{color:var(--link)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .try[data-s="2"] .task .mk2{animation:pop .42s var(--ease-out)}
+  .try[data-s="2"] .burst i{animation:burst .65s var(--ease-out)}
+}
+@media (prefers-reduced-motion:reduce){.stack svg,.num i,.task,.later{transform:none!important}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.14)}}
+@keyframes burst{0%{opacity:1;transform:none}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.4)}}
 </style>
-<script>document.documentElement.className='js'</script>
 </head>
 <body>
 <svg class="lk-curve" viewBox="0 0 375 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 150 C90 120 170 24 385 6"/></svg>
@@ -503,74 +308,48 @@ a.lk-free{text-decoration:none}
 </header>
 <main>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="glow"><stop offset="0" stop-color="#8E4527"/><stop offset=".35" stop-color="#AE6141"/><stop offset=".7" stop-color="#D08A5C" stop-opacity=".5"/><stop offset="1" stop-color="#E1BC80" stop-opacity="0"/></radialGradient></defs></svg>
-<div class="top">
-  <div class="tp-head"><h1>ذاكر، <em>وابنِ مدينتك</em></h1><p class="lk-lead">كل دقيقة مذاكرة تبني مبنى في مدينتك</p><p class="lk-free"><i aria-hidden="true"></i>مجاني، وأول 7 أيام كل المزايا مفتوحة</p></div>
-  <div class="tp-shop" id="get"><div class="lk-lab">حمّل وتيرة</div><div class="lk-list"><a class="lk-row" href="https://apps.apple.com/app/id6821022797" style="--c:#C99A4B"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="8.6" height="17" rx="2.2"/><path d="M7.4 17.6h1.8"/><rect x="14.6" y="8" width="5.6" height="12.5" rx="1.6"/></svg></span><span class="lk-tx"><b>آيفون وآيباد</b><small>من App Store</small></span><span class="lk-go">حمّل</span></a><a class="lk-row" href="https://apps.apple.com/app/id6821022797" style="--c:#6B7A8F"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="10.5" rx="1.6"/><path d="M2 19h20"/></svg></span><span class="lk-tx"><b>ماك</b><small>بشريحة M1 أو أحدث</small></span><span class="lk-go">حمّل</span></a><a class="lk-row" href="/app/" style="--c:#3F8F8C"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2 10.8 5v6.3H4zM13 4.7 20 3.6v7.7h-7zM4 12.9h6.8v6.2L4 18zM13 12.9h7v7.6l-7-1.1z"/></svg></span><span class="lk-tx"><b>لابتوب ويندوز</b><small>من Chrome أو Edge</small></span><span class="lk-go">افتح</span></a></div>
-  <div class="lk-lab">قريباً</div>
-  <div class="lk-list"><div class="lk-later"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 16a6.5 6.5 0 0 1 13 0z"/><path d="M8.4 10.6 6.8 8M15.6 10.6l1.6-2.6"/><circle cx="9.6" cy="13.2" r=".6" fill="currentColor"/><circle cx="14.4" cy="13.2" r=".6" fill="currentColor"/></svg></span><span class="lk-tx"><b>أندرويد</b><small>Google Play</small></span><span class="lk-tag">قريباً</span></div><div class="lk-later"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg></span><span class="lk-tx"><b>هواوي</b><small>AppGallery</small></span><span class="lk-tag">قريباً</span></div></div></div>
-  
-</div>
-
-<section class="sec"><h2>شوف وتيرة من داخل</h2><div class="lk-shots"><img src="/links/store-1.webp" width="480" height="1043" alt="ذاكر، وابنِ مدينتك. كل دقيقة مذاكرة تبني مبنى في مدينتك" loading="lazy" decoding="async"><img src="/links/store-2.webp" width="480" height="1043" alt="سجّل مهامك. مهامك وعاداتك في مكان واحد" loading="lazy" decoding="async"><img src="/links/store-3.webp" width="480" height="1043" alt="سجّل مواعيدك المهمة. عدّ تنازلي لكل موعد ومناسبة" loading="lazy" decoding="async"><img src="/links/store-4.webp" width="480" height="1043" alt="ابنِ مساحاتك الخاصة. مهام ومحادثة مع أهلك وربعك" loading="lazy" decoding="async"><img src="/links/store-5.webp" width="480" height="1043" alt="معالم سعودية حقيقية. دوّار الكتاب وستة معالم ثانية تبنيها" loading="lazy" decoding="async"><img src="/links/store-6.webp" width="480" height="1043" alt="نافس ربعك. وشعار جامعتك جنب اسمك في اللوحة" loading="lazy" decoding="async"></div></section>
-<div class="hero">
-  <div class="sky" aria-hidden="true"><span style="--x:5%;--y:12%;--s:92px;--d:7s;--r:-6deg;--z:1;--i:0"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg></span><span style="--x:8%;--y:58%;--s:60px;--d:9s;--r:8deg;--z:0.6;--i:1"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></span><span style="--x:6%;--y:90%;--s:54px;--d:8s;--r:-10deg;--z:0.8;--i:2"><svg viewBox="0 0 36 36"><path d="M7 20 L14 27 L29 9" fill="none" style="stroke:var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="--x:23%;--y:3%;--s:40px;--d:10s;--r:0deg;--z:0.4;--i:3"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg></span><span style="--x:15%;--y:74%;--s:30px;--d:6s;--r:0deg;--z:0.5;--i:4"><svg viewBox="0 0 36 36"><path d="M18 5 L20.6 15.4 L31 18 L20.6 20.6 L18 31 L15.4 20.6 L5 18 L15.4 15.4Z" style="fill:var(--sand)"/></svg></span><span style="--x:94%;--y:14%;--s:78px;--d:8s;--r:10deg;--z:1;--i:5"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></span><span style="--x:92%;--y:58%;--s:58px;--d:10s;--r:0deg;--z:0.7;--i:6"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg></span><span style="--x:95%;--y:90%;--s:60px;--d:7s;--r:12deg;--z:0.9;--i:7"><svg viewBox="0 0 36 36"><path d="M7 20 L14 27 L29 9" fill="none" style="stroke:var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="--x:76%;--y:3%;--s:40px;--d:9s;--r:0deg;--z:0.4;--i:8"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></span><span style="--x:85%;--y:74%;--s:28px;--d:6s;--r:0deg;--z:0.5;--i:9"><svg viewBox="0 0 36 36"><path d="M18 5 L20.6 15.4 L31 18 L20.6 20.6 L18 31 L15.4 20.6 L5 18 L15.4 15.4Z" style="fill:var(--sand)"/></svg></span></div>
-  <h2><span class="w"><span style="--i:0">سويت</span></span> <span class="w"><span style="--i:1">نصها؟</span></span> <span class="w"><span style="--i:2">محسوبة</span></span></h2>
-  <p class="lead">وتيرة تطبيق مهام وعادات ما يعاقبك. الإنجاز الجزئي ينحسب، ويوم ما تقدر فيه تجمّده وسلسلتك تبقى</p>
-  <div class="try" id="try" data-s="0" data-say="[&quot;اضغط المهمة وشوف وش يصير لسلسلتك&quot;,&quot;إنجاز جزئي. اليوم انحسب، وسلسلتك صارت 5 أيام&quot;,&quot;مكتملة. سلسلتك 5 أيام&quot;,&quot;مؤجلة لبكرة. اليوم ما انحسب، وتجميده يحفظ سلسلتك عند 4 أيام&quot;]">
-    <div class="row rise" style="--i:5">
-      <button class="task" type="button" aria-describedby="say"><span class="stack"><svg class="mk0" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><svg class="mk1" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><svg class="mk2" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><svg class="mk3" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--mute)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/><path class="flip" d="M20 13.5 L15 18 L20 22.5" fill="none" style="stroke:var(--mute)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="burst"><i style="--x:0px;--y:-30px"></i><i style="--x:26px;--y:-15px"></i><i style="--x:26px;--y:15px"></i><i style="--x:0px;--y:30px"></i><i style="--x:-26px;--y:15px"></i><i style="--x:-26px;--y:-15px"></i></span></span><span class="title">اقرأ 20 صفحة</span></button>
-      <button class="later" type="button"><span class="a">أجّلها لبكرة</span><span class="b">رجّعها لليوم</span></button>
-    </div>
-    <p class="say rise" id="say" style="--i:6" aria-live="polite">اضغط المهمة وشوف وش يصير لسلسلتك</p>
-    <div class="week">
-      <ol class="days" aria-hidden="true"><li class="rise" style="--i:7"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg></li><li class="rise" style="--i:8"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li class="rise" style="--i:9"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></li><li class="rise" style="--i:10"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></li><li class="rise" style="--i:11"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li class="rise" style="--i:12"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li class="today rise" style="--i:13"><span class="stack"><svg class="mk0" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><svg class="mk1" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><svg class="mk2" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><svg class="mk3" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></span><small>اليوم</small></li></ol>
-      <p class="streak rise" style="--i:14"><span>سلسلتك</span><b class="num"><i>4</i><i aria-hidden="true">5</i></b><span>أيام</span></p>
-    </div>
-  </div>
-</div>
-<section class="story"><p><span style="--k:0">أغلب</span> <span style="--k:1">التطبيقات</span> <span style="--k:2">تعرف</span> <span style="--k:3">حالتين:</span> <span style="--k:4">سويتها</span> <span style="--k:5">أو</span> <span style="--k:6">ما</span> <span style="--k:7">سويتها،</span> <span style="--k:8">ووتيرة</span> <span style="--k:9">فيه</span> <span style="--k:10">حالة</span> <span style="--k:11">ثالثة:</span> <span style="--k:12">سويت</span> <span style="--k:13">نصها،</span> <span style="--k:14">وهذي</span> <span style="--k:15">محسوبة</span> <span style="--k:16">لك</span></p></section>
-<section class="duo">
-  <h2>ذاكر، ومدينتك تكبر</h2>
-  <div class="pair">
-    <article class="feat"><div class="txt"><h3>مدينتي</h3><p>كل جلسة مذاكرة تبني لك مبنى. بيت، عمارة، برج، لين تصير مدينتك عاصمة كبرى</p><ul><li>العمال يشتغلون قدامك</li><li>اقفل التطبيقات اللي تشتتك</li><li>العداد على شاشة القفل</li></ul></div><div class="shots two"><figure class="ph"><img src="/shots/city.jpg" alt="مدينة مبنية من جلسات المذاكرة" width="600" height="1219" loading="lazy" decoding="async"></figure><figure class="ph back"><img src="/shots/session.jpg" alt="جلسة مذاكرة ومبنى ينبني" width="600" height="1219" loading="lazy" decoding="async"></figure></div></article>
-    <article class="feat"><div class="txt"><h3>مجتمعي</h3><p>شوف مين يذاكر الحين من أصحابك، وتنافسوا على المركز الأول</p><ul><li>أصحاب ومجموعات</li><li>لوحة الأسبوع</li><li>ذاكروا سوا</li></ul></div><div class="shots two"><figure class="ph"><img src="/shots/board.jpg" alt="لوحة ترتيب الأصحاب" width="600" height="1219" loading="lazy" decoding="async"></figure><figure class="ph back"><img src="/shots/community.jpg" alt="الأصحاب اللي يذاكرون الحين" width="600" height="1219" loading="lazy" decoding="async"></figure></div></article>
-  </div>
-</section>
-<section class="more">
-  <h2>وباقي اللي يحتاجه يومك</h2>
-  <div class="bento">
-    <article class="tile t-states"><div class="art" aria-hidden="true"><div class="phone"><i class="isl"></i><div class="top"><div class="lg"><svg viewBox="80 40 280 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="وتيرة"><defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8E4527"/><stop offset=".35" stop-color="#AE6141"/><stop offset=".7" stop-color="#D08A5C" stop-opacity=".5"/><stop offset="1" stop-color="#E1BC80" stop-opacity="0"/></radialGradient></defs><path d="M109.4 90.4L107.4 90.4L101.9 115.8C95.0 128.3 92.1 136.7 92.1 148.1C92.1 161.6 98.0 172.4 115.8 172.4C125.0 172.4 137.3 169.6 145.1 165.7L151.7 149.0C159.2 129.9 155.1 116.9 140.4 106.1L142.4 99.7ZM151.7 141.9C147.3 142.6 133.8 144.1 120.9 144.1C102.9 144.1 96.6 140.6 96.6 135.8C96.6 131.0 102.8 123.8 108.6 117.7C134.4 123.7 146.1 132.2 151.7 141.9ZM168.8 127.7C176.4 135.3 186.5 144.5 192.8 154.7C188.0 171.2 165.9 182.0 138.2 186.9L138.2 189.9L170.4 206.3C185.0 189.3 195.5 167.3 195.9 145.4C203.3 144.5 207.8 135.2 214.2 123.8C214.8 122.6 217.7 117.8 218.3 116.6L232.1 118.4L232.1 101.3L226.4 101.3C216.3 114.8 211.2 122.2 204.8 122.2C197.3 122.2 190.5 112.0 182.0 103.4L179.0 103.4ZM241.7 170.0C246.5 170.0 249.0 167.4 249.0 162.7L249.0 141.7C236.0 141.7 232.4 141.2 232.4 129.3L232.4 101.3L227.1 101.3L217.8 114.1L217.8 116.2L220.5 138.3C223.5 163.1 232.5 170.0 241.5 170.0ZM270.9 97.0L267.9 97.0L257.4 121.8C264.2 126.8 271.7 134.0 275.9 139.2C267.9 140.8 258.2 141.7 249.2 141.7C244.4 141.7 241.8 144.2 241.8 149.0L241.8 170.0C249.9 170.0 261.2 167.4 269.7 162.5L277.2 142.4C279.6 136.1 280.8 129.9 280.7 123.8L284.1 115.7ZM320.4 204.1C339.2 183.8 347.7 166.1 347.7 144.3C347.7 123.5 339.8 99.8 320.9 99.8C306.2 99.8 292.7 114.2 292.7 137.0C292.7 155.6 301.7 162.9 312.9 162.9C322.5 162.9 336.0 158.3 344.6 148.4C344.7 149.2 344.7 149.9 344.7 150.7C344.7 163.6 327.3 178.7 288.0 184.7L288.0 187.7ZM315.0 137.6C302.9 137.6 295.4 136.2 295.4 132.5C295.4 128.8 303.3 125.9 311.1 125.9C320.3 125.9 330.5 129.9 337.1 135.9C332.1 136.8 324.3 137.6 315.0 137.6Z" fill="currentColor"/><circle cx="278.6" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="244.3" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="236" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle cx="201.7" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle cx="139" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle cx="104.7" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle cx="139" cy="68.8" r="13.7" fill="#AE6141"/><circle cx="104.7" cy="68.8" r="13.7" fill="#AE6141"/></svg></div><svg class="ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--line)" stroke-width="4"/><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--accent)" stroke-width="4" stroke-linecap="round" stroke-dasharray="50.3 100.5" transform="rotate(-90 20 20)"/><text x="20" y="23.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ink)">50%</text></svg></div><div><b>أهلاً بك</b><small>أنجزت 1 من 3 اليوم</small></div><div class="tabs"><span>اليوم</span><span>غداً</span><span>بعد غد</span></div><div class="rw" style="--n:0"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><span>اشرب ماء</span></div><div class="rw" style="--n:1"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><span>مشي 30 دقيقة</span></div><div class="rw" style="--n:2"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><span>اقرأ 20 صفحة</span></div></div><div class="three"><span style="--n:0"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><small>لم تبدأ</small></span><span style="--n:1"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><small>جزئي</small></span><span style="--n:2"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><small>مكتملة</small></span></div></div><h3>ثلاث حالات لكل مهمة</h3><p>لم تبدأ، جزئي، مكتملة. الجزئي محسوب</p></article>
-    <article class="tile t-later"><div class="art" aria-hidden="true"><div class="keep"><ol><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li class="swap"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></li></ol><b>4</b></div></div><h3>التجميد يحفظ سلسلتك</h3><p>يوم ما قدرت فيه؟ جمّده، وسلسلتك تكمل</p></article>
-    <article class="tile t-remind"><div class="art" aria-hidden="true"><div class="note"><img src="/icon.png" alt="" width="40" height="40"><div><b>وتيرة</b><span>صباح الخير، مهامك جاهزة وتنتظرك</span></div></div></div><h3>تذكير بلطف</h3><p>ينبهك بدون ما يلومك</p></article>
-    <article class="tile t-share"><div class="art" aria-hidden="true"><div class="card"><div class="logo"><svg viewBox="80 40 280 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="وتيرة"><defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8E4527"/><stop offset=".35" stop-color="#AE6141"/><stop offset=".7" stop-color="#D08A5C" stop-opacity=".5"/><stop offset="1" stop-color="#E1BC80" stop-opacity="0"/></radialGradient></defs><path d="M109.4 90.4L107.4 90.4L101.9 115.8C95.0 128.3 92.1 136.7 92.1 148.1C92.1 161.6 98.0 172.4 115.8 172.4C125.0 172.4 137.3 169.6 145.1 165.7L151.7 149.0C159.2 129.9 155.1 116.9 140.4 106.1L142.4 99.7ZM151.7 141.9C147.3 142.6 133.8 144.1 120.9 144.1C102.9 144.1 96.6 140.6 96.6 135.8C96.6 131.0 102.8 123.8 108.6 117.7C134.4 123.7 146.1 132.2 151.7 141.9ZM168.8 127.7C176.4 135.3 186.5 144.5 192.8 154.7C188.0 171.2 165.9 182.0 138.2 186.9L138.2 189.9L170.4 206.3C185.0 189.3 195.5 167.3 195.9 145.4C203.3 144.5 207.8 135.2 214.2 123.8C214.8 122.6 217.7 117.8 218.3 116.6L232.1 118.4L232.1 101.3L226.4 101.3C216.3 114.8 211.2 122.2 204.8 122.2C197.3 122.2 190.5 112.0 182.0 103.4L179.0 103.4ZM241.7 170.0C246.5 170.0 249.0 167.4 249.0 162.7L249.0 141.7C236.0 141.7 232.4 141.2 232.4 129.3L232.4 101.3L227.1 101.3L217.8 114.1L217.8 116.2L220.5 138.3C223.5 163.1 232.5 170.0 241.5 170.0ZM270.9 97.0L267.9 97.0L257.4 121.8C264.2 126.8 271.7 134.0 275.9 139.2C267.9 140.8 258.2 141.7 249.2 141.7C244.4 141.7 241.8 144.2 241.8 149.0L241.8 170.0C249.9 170.0 261.2 167.4 269.7 162.5L277.2 142.4C279.6 136.1 280.8 129.9 280.7 123.8L284.1 115.7ZM320.4 204.1C339.2 183.8 347.7 166.1 347.7 144.3C347.7 123.5 339.8 99.8 320.9 99.8C306.2 99.8 292.7 114.2 292.7 137.0C292.7 155.6 301.7 162.9 312.9 162.9C322.5 162.9 336.0 158.3 344.6 148.4C344.7 149.2 344.7 149.9 344.7 150.7C344.7 163.6 327.3 178.7 288.0 184.7L288.0 187.7ZM315.0 137.6C302.9 137.6 295.4 136.2 295.4 132.5C295.4 128.8 303.3 125.9 311.1 125.9C320.3 125.9 330.5 129.9 337.1 135.9C332.1 136.8 324.3 137.6 315.0 137.6Z" fill="currentColor"/><circle cx="278.6" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="244.3" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="236" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle cx="201.7" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle cx="139" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle cx="104.7" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle cx="139" cy="68.8" r="13.7" fill="#AE6141"/><circle cx="104.7" cy="68.8" r="13.7" fill="#AE6141"/></svg></div><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><ol><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li></ol><span>وتيرة ما تعاقبك</span></div></div><h3>شارك إنجازك</h3><p>صورة جاهزة ليومك أو لسلسلتك</p></article>
-    <article class="tile t-stats"><div class="art" aria-hidden="true"><div class="bars"><i style="--h:42%;--n:0"></i><i style="--h:68%;--n:1"></i><i style="--h:30%;--n:2"></i><i style="--h:86%;--n:3"></i><i style="--h:58%;--n:4"></i><i style="--h:74%;--n:5"></i><i style="--h:100%;--n:6"></i></div></div><h3>إحصائيات</h3><p>إنجازك بالأسبوع والشهر والسنة</p></article>
-    <article class="tile t-widgets"><div class="txt"><span class="tag">جديد</span><h3>وعلى شاشة جوالك</h3><p>ويدجت للشاشة الرئيسية وشاشة القفل يوريك يومك وسلسلتك بدون ما تفتح التطبيق</p></div><div class="hs" aria-hidden="true"><svg class="orn" viewBox="0 0 270 404" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#F3E3CF" stroke-linecap="round" stroke-linejoin="round"><path d="M0 7 L6 13 L18 0" stroke-width="1.33" transform="translate(30 60) rotate(-8) scale(1.5)"/><path d="M0 7 L6 13 L18 0" stroke-width="1.82" transform="translate(206 34) rotate(10) scale(1.1)"/><path d="M0 7 L6 13 L18 0" stroke-width="1.54" transform="translate(232 196) rotate(-4) scale(1.3)"/><path d="M0 7 L6 13 L18 0" stroke-width="2.00" transform="translate(18 214) rotate(12) scale(1)"/><path d="M0 7 L6 13 L18 0" stroke-width="2.50" transform="translate(120 236) rotate(-14) scale(0.8)"/><path d="M0 7 L6 13 L18 0" stroke-width="1.33" transform="translate(214 332) rotate(6) scale(1.5)"/><path d="M0 7 L6 13 L18 0" stroke-width="1.67" transform="translate(58 352) rotate(-10) scale(1.2)"/><path d="M0 7 L6 13 L18 0" stroke-width="2.22" transform="translate(140 386) rotate(8) scale(0.9)"/><path d="M0 7 L6 13 L18 0" stroke-width="2.50" transform="translate(246 96) rotate(0) scale(0.8)"/><circle cx="236" cy="256" r="9" stroke-width="1.4" stroke-dasharray="2 3.2"/><circle cx="36" cy="300" r="7" stroke-width="1.4" stroke-dasharray="2 3.2"/><circle cx="128" cy="352" r="6" stroke-width="1.4" stroke-dasharray="2 3.2"/><path d="M24 398 C70 330 60 250 122 214 C176 184 150 110 222 74" stroke-width="1.6" stroke-dasharray="0.1 6"/></g><g fill="#F3E3CF"><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" transform="translate(250 60) scale(1)"/><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" transform="translate(14 150) scale(0.8)"/><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" transform="translate(176 372) scale(1.1)"/><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" transform="translate(100 22) scale(0.7)"/><path d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5Z" transform="translate(20 388) scale(0.8)"/></g><circle cx="226" cy="70" r="20" fill="url(#glow)"/><circle cx="226" cy="70" r="8" fill="#E1BC80"/></svg><i class="isl"></i><div class="wd m"><div class="hd"><b>اليوم</b><svg class="ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--line)" stroke-width="4"/><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--accent)" stroke-width="4" stroke-linecap="round" stroke-dasharray="50.3 100.5" transform="rotate(-90 20 20)"/><text x="20" y="23.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ink)">50%</text></svg></div><div class="r"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><span>اشرب ماء</span></div><div class="r"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><span>مشي 30 دقيقة</span></div><div class="r"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><span>اقرأ 20 صفحة</span></div></div><div class="two"><div class="wd s"><b class="n">5</b><small>أيام متتالية</small><ol><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg></li></ol></div><div class="wd s c"><svg class="ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--line)" stroke-width="4"/><circle cx="20" cy="20" r="16" fill="none" style="stroke:var(--accent)" stroke-width="4" stroke-linecap="round" stroke-dasharray="50.3 100.5" transform="rotate(-90 20 20)"/><text x="20" y="23.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ink)">50%</text></svg><small>1 من 3</small></div></div><div class="apps"><span><img src="/icon.png" alt="" width="44" height="44"><small>وتيرة</small></span><span><i></i></span><span><i></i></span><span><i></i></span></div></div></article>
-  </div>
-  <p class="trial">وفيه بعد: التقويم، وتصنيفات بألوانها أول 7 أيام كل المزايا مفتوحة، ومنها المزامنة بين أجهزتك. بعدها يبقى التطبيق مجاني بباقة محدودة وتجميدين في الشهر، وبرو يفتح الباقي و5 تجميدات في الشهر</p>
-</section>
-<section class="duo">
-  <h2>أكثر من قائمة يومك</h2>
-  <div class="pair">
-    <article class="feat"><div class="txt"><h3>قوائم خاصة</h3><p>قائمة لمواعيدك أو اختباراتك أو مناسباتك، وكل موعد له عدّ تنازلي بالأيام</p><ul><li>بالهجري أو الميلادي</li><li>يتكرر كل شهر أو سنة</li><li>تذكير قبله بيوم أو أسبوع</li></ul></div><div class="shots"><figure class="ph"><img src="/shots/lists.jpg" alt="قائمة مواعيد فيها عدّ تنازلي" width="600" height="1304" loading="lazy" decoding="async"></figure></div></article>
-    <article class="feat"><div class="txt"><h3>مساحات مشتركة</h3><p>مساحة لأهلك أو أصحابك أو فريقك. توزعون المهام وكل واحد يشوف اللي عليه، وتتكلمون في دردشتها</p><ul><li>دعوة برابط</li><li>دردشة لكل مساحة</li><li>تنبيه لما تخلص مهمة</li></ul></div><div class="shots two"><figure class="ph"><img src="/shots/space.jpg" alt="مساحة فيها مهام موزعة على أعضائها" width="600" height="1304" loading="lazy" decoding="async"></figure><figure class="ph back"><img src="/shots/chat-dark.jpg" alt="دردشة مساحة" width="600" height="1304" loading="lazy" decoding="async"></figure></div></article>
-  </div>
-</section>
-<section class="line"><div class="lines"><p class="on">يومك ما يحتاج يكون كامل عشان ينحسب</p><p aria-hidden="true">نص المهمة محسوب</p><p aria-hidden="true">أجّلتها أمس؟ اليوم يوم جديد</p><p aria-hidden="true">عشر دقايق اليوم أحسن من ساعة مؤجلة</p><p aria-hidden="true">القليل كل يوم يسبق الكثير مرة في الشهر</p></div></section>
-<section class="data">
-  <h2>بياناتك لك</h2>
-  <p style="--n:1">بدون إعلانات ولا تتبع. وتحذف حسابك وكل بياناته من داخل التطبيق متى ما بغيت</p>
-  <a style="--n:2" href="/privacy/">اقرأ سياسة الخصوصية</a>
-</section>
-<section class="end">
-  <div class="big"><svg viewBox="80 40 280 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="وتيرة"><defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8E4527"/><stop offset=".35" stop-color="#AE6141"/><stop offset=".7" stop-color="#D08A5C" stop-opacity=".5"/><stop offset="1" stop-color="#E1BC80" stop-opacity="0"/></radialGradient></defs><path d="M109.4 90.4L107.4 90.4L101.9 115.8C95.0 128.3 92.1 136.7 92.1 148.1C92.1 161.6 98.0 172.4 115.8 172.4C125.0 172.4 137.3 169.6 145.1 165.7L151.7 149.0C159.2 129.9 155.1 116.9 140.4 106.1L142.4 99.7ZM151.7 141.9C147.3 142.6 133.8 144.1 120.9 144.1C102.9 144.1 96.6 140.6 96.6 135.8C96.6 131.0 102.8 123.8 108.6 117.7C134.4 123.7 146.1 132.2 151.7 141.9ZM168.8 127.7C176.4 135.3 186.5 144.5 192.8 154.7C188.0 171.2 165.9 182.0 138.2 186.9L138.2 189.9L170.4 206.3C185.0 189.3 195.5 167.3 195.9 145.4C203.3 144.5 207.8 135.2 214.2 123.8C214.8 122.6 217.7 117.8 218.3 116.6L232.1 118.4L232.1 101.3L226.4 101.3C216.3 114.8 211.2 122.2 204.8 122.2C197.3 122.2 190.5 112.0 182.0 103.4L179.0 103.4ZM241.7 170.0C246.5 170.0 249.0 167.4 249.0 162.7L249.0 141.7C236.0 141.7 232.4 141.2 232.4 129.3L232.4 101.3L227.1 101.3L217.8 114.1L217.8 116.2L220.5 138.3C223.5 163.1 232.5 170.0 241.5 170.0ZM270.9 97.0L267.9 97.0L257.4 121.8C264.2 126.8 271.7 134.0 275.9 139.2C267.9 140.8 258.2 141.7 249.2 141.7C244.4 141.7 241.8 144.2 241.8 149.0L241.8 170.0C249.9 170.0 261.2 167.4 269.7 162.5L277.2 142.4C279.6 136.1 280.8 129.9 280.7 123.8L284.1 115.7ZM320.4 204.1C339.2 183.8 347.7 166.1 347.7 144.3C347.7 123.5 339.8 99.8 320.9 99.8C306.2 99.8 292.7 114.2 292.7 137.0C292.7 155.6 301.7 162.9 312.9 162.9C322.5 162.9 336.0 158.3 344.6 148.4C344.7 149.2 344.7 149.9 344.7 150.7C344.7 163.6 327.3 178.7 288.0 184.7L288.0 187.7ZM315.0 137.6C302.9 137.6 295.4 136.2 295.4 132.5C295.4 128.8 303.3 125.9 311.1 125.9C320.3 125.9 330.5 129.9 337.1 135.9C332.1 136.8 324.3 137.6 315.0 137.6Z" fill="currentColor"/><circle cx="278.6" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="244.3" cy="74.7" r="11.233999999999998" fill="none" stroke="#AE6141" stroke-width="4.109999999999999" stroke-dasharray="5.8 4.9" stroke-linecap="round"/><circle cx="236" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle cx="201.7" cy="194.4" r="11.508" fill="#AE6141" fill-opacity=".35" stroke="#AE6141" stroke-width="3.562"/><circle class="halo" cx="139" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle class="halo" cx="104.7" cy="68.8" r="21.92" fill="url(#glow)" opacity=".55"/><circle class="dot" cx="139" cy="68.8" r="13.7" fill="#AE6141"/><circle class="dot" cx="104.7" cy="68.8" r="13.7" fill="#AE6141"/></svg></div>
-  <a class="pill" href="/get/">حمّل وتيرة</a>
-  <nav class="lk-chips" aria-label="تابعنا">
+<div class="top get">
+  <div class="tp-head"><h1>ذاكر، <em>وابنِ مدينتك</em></h1><p class="lk-lead">تطبيق للمذاكرة والمهام. كل دقيقة تذاكرها تبني مبنى في مدينتك</p>
+    <div class="act"><a class="pp-btn dl dl-ios" href="https://apps.apple.com/app/id6821022797">حمّل وتيرة من App Store</a><a class="pp-btn dl dl-mac" href="https://apps.apple.com/app/id6821022797">حمّل وتيرة للماك</a><a class="pp-btn dl dl-desk" href="/app/">ثبّت وتيرة على لابتوبك</a><a class="pp-btn dl dl-any" href="#get">حمّل وتيرة مجاناً</a><div class="dl dl-soon"><p><b>وتيرة قريباً على أندرويد وهواوي</b><br>تابعنا وتعرف أول ما ينزل</p><nav class="lk-chips" aria-label="تابعنا">
     <a href="https://www.tiktok.com/@watiraapp" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 3.5v10.9a3.6 3.6 0 1 1-3.6-3.6"/><path d="M14.2 3.5c.5 2.6 2.4 4.3 5 4.4"/></svg>TikTok</a>
     <a href="https://www.instagram.com/watiraapp" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".7" fill="currentColor"/></svg>Instagram</a>
     <a href="https://x.com/watiraapp" dir="ltr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4h4.3l10.7 16h-4.3z"/><path d="M19.2 4l-6.3 7.1M4.8 20l6.3-7.1"/></svg>X</a>
-  </nav>
+  </nav></div></div>
+    <div class="under act"><span>مجاني، وأول 7 أيام كل المزايا مفتوحة</span><a href="#get">جهاز ثاني؟</a></div>
+    <p class="under act rate"><span><i aria-hidden="true">★</i> <b>4.8 من 5</b>، أكثر من 500 تقييم في App Store</span></p>
+  </div>
+  <div class="tp-shop qr"><svg viewBox="0 0 29 29" aria-hidden="true"><path d="M0 0h7v1h-7zM8 0h4v1h-4zM13 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM20 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h2v1h-2zM17 1h1v1h-1zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h2v1h-2zM16 2h1v1h-1zM19 2h2v1h-2zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h2v1h-2zM13 3h2v1h-2zM17 3h1v1h-1zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h4v1h-4zM17 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM16 5h3v1h-3zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM12 7h2v1h-2zM15 7h1v1h-1zM0 8h2v1h-2zM3 8h2v1h-2zM6 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM2 9h4v1h-4zM7 9h1v1h-1zM10 9h1v1h-1zM15 9h2v1h-2zM19 9h1v1h-1zM24 9h1v1h-1zM26 9h2v1h-2zM0 10h1v1h-1zM3 10h2v1h-2zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h2v1h-2zM15 10h1v1h-1zM17 10h2v1h-2zM22 10h1v1h-1zM26 10h1v1h-1zM1 11h2v1h-2zM4 11h2v1h-2zM8 11h1v1h-1zM14 11h1v1h-1zM16 11h4v1h-4zM23 11h3v1h-3zM28 11h1v1h-1zM2 12h1v1h-1zM4 12h3v1h-3zM9 12h2v1h-2zM13 12h3v1h-3zM19 12h2v1h-2zM22 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM7 13h4v1h-4zM12 13h1v1h-1zM14 13h2v1h-2zM22 13h7v1h-7zM2 14h1v1h-1zM5 14h4v1h-4zM14 14h2v1h-2zM18 14h2v1h-2zM21 14h2v1h-2zM24 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM12 15h3v1h-3zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h2v1h-2zM24 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM0 16h1v1h-1zM2 16h7v1h-7zM10 16h3v1h-3zM15 16h2v1h-2zM18 16h3v1h-3zM25 16h1v1h-1zM0 17h1v1h-1zM3 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM15 17h2v1h-2zM18 17h2v1h-2zM21 17h1v1h-1zM24 17h1v1h-1zM26 17h2v1h-2zM0 18h2v1h-2zM4 18h1v1h-1zM6 18h1v1h-1zM8 18h3v1h-3zM12 18h5v1h-5zM19 18h1v1h-1zM21 18h5v1h-5zM28 18h1v1h-1zM0 19h3v1h-3zM7 19h2v1h-2zM10 19h2v1h-2zM13 19h1v1h-1zM15 19h1v1h-1zM19 19h1v1h-1zM24 19h3v1h-3zM0 20h2v1h-2zM3 20h1v1h-1zM5 20h3v1h-3zM10 20h2v1h-2zM13 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM19 20h9v1h-9zM8 21h3v1h-3zM12 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h2v1h-2zM0 22h7v1h-7zM9 22h3v1h-3zM13 22h1v1h-1zM15 22h1v1h-1zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM11 23h3v1h-3zM16 23h2v1h-2zM19 23h2v1h-2zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h3v1h-3zM19 24h7v1h-7zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM13 25h3v1h-3zM18 25h4v1h-4zM23 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM10 26h4v1h-4zM15 26h2v1h-2zM20 26h1v1h-1zM23 26h2v1h-2zM26 26h3v1h-3zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM15 27h1v1h-1zM18 27h1v1h-1zM22 27h5v1h-5zM28 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM14 28h3v1h-3zM18 28h4v1h-4zM23 28h2v1h-2z" fill="#2A1B0C"/></svg><b>على جوالك؟</b><small>وجّه كاميرا الآيفون هنا</small></div>
+</div>
+<section class="shots-sec" aria-label="شوف وتيرة من داخل"><div class="lk-shots"><img src="/links/store-1.webp" width="480" height="1043" alt="ذاكر، وابنِ مدينتك. كل دقيقة مذاكرة تبني مبنى في مدينتك"><img src="/links/store-2.webp" width="480" height="1043" alt="سجّل مهامك. مهامك وعاداتك في مكان واحد"><img src="/links/store-3.webp" width="480" height="1043" alt="سجّل مواعيدك المهمة. عدّ تنازلي لكل موعد ومناسبة" loading="lazy" decoding="async"><img src="/links/store-4.webp" width="480" height="1043" alt="ابنِ مساحاتك الخاصة. مهام ومحادثة مع أهلك وربعك" loading="lazy" decoding="async"><img src="/links/store-5.webp" width="480" height="1043" alt="معالم سعودية حقيقية. دوّار الكتاب وستة معالم ثانية تبنيها" loading="lazy" decoding="async"><img src="/links/store-6.webp" width="480" height="1043" alt="نافس ربعك. وشعار جامعتك جنب اسمك في اللوحة" loading="lazy" decoding="async"></div></section>
+<section class="sec"><h2>كيف تبدأ؟</h2>
+  <ol class="steps"><li><i aria-hidden="true">1</i><div><b>اختر وقتك</b><span>من 5 دقايق لين 5 ساعات</span></div></li><li><i aria-hidden="true">2</i><div><b>ذاكر</b><span>والعمال يبنون مبناك قدامك</span></div></li><li><i aria-hidden="true">3</i><div><b>مدينتك تكبر</b><span>وتنافس فيها ربعك وجامعتك</span></div></li></ol>
 </section>
-<div class="dock"><a href="/get/"><i></i>حمّل وتيرة</a></div>
+<section class="sec"><h2>سويت نصها؟ محسوبة</h2><p class="sub">مهامك وعاداتك معك في نفس التطبيق، والإنجاز الجزئي ينحسب لك</p>
+  <div class="try" id="try" data-s="0" data-say="[&quot;اضغط المهمة وشوف وش يصير لسلسلتك&quot;,&quot;إنجاز جزئي. اليوم انحسب، وسلسلتك صارت 5 أيام&quot;,&quot;مكتملة. سلسلتك 5 أيام&quot;,&quot;مؤجلة لبكرة. اليوم ما انحسب، وتجميده يحفظ سلسلتك عند 4 أيام&quot;]">
+    <div class="row">
+      <button class="task" type="button" aria-describedby="say"><span class="stack"><svg class="mk0" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><svg class="mk1" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><svg class="mk2" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><svg class="mk3" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--mute)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/><path class="flip" d="M20 13.5 L15 18 L20 22.5" fill="none" style="stroke:var(--mute)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="burst"><i style="--x:0px;--y:-30px"></i><i style="--x:26px;--y:-15px"></i><i style="--x:26px;--y:15px"></i><i style="--x:0px;--y:30px"></i><i style="--x:-26px;--y:15px"></i><i style="--x:-26px;--y:-15px"></i></span></span><span class="title">اقرأ 20 صفحة</span></button>
+      <button class="later" type="button"><span class="a">أجّلها لبكرة</span><span class="b">رجّعها لليوم</span></button>
+    </div>
+    <p class="say" id="say" aria-live="polite">اضغط المهمة وشوف وش يصير لسلسلتك</p>
+    <div class="week">
+      <ol class="days" aria-hidden="true"><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--accent)"/></svg></li><li class="today"><span class="stack"><svg class="mk0" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8" stroke-dasharray="2.4 3.2" stroke-linecap="round"/></svg><svg class="mk1" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper)"/><circle cx="18" cy="18" r="9" style="fill:var(--accent)" opacity=".32"/><g fill="none" style="stroke:var(--accent)" stroke-width="1.5"><ellipse cx="18" cy="18" rx="9.8" ry="8.6" transform="rotate(-14 18 18)"/><ellipse cx="18.5" cy="17.5" rx="9" ry="9.5" transform="rotate(10 18 18)"/></g></svg><svg class="mk2" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="url(#glow)"/><circle cx="18" cy="18" r="9.5" style="fill:var(--accent)"/></svg><svg class="mk3" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="9" style="fill:var(--paper);stroke:var(--accent)" stroke-width="1.8"/><line x1="11.6" y1="24.4" x2="24.4" y2="11.6" style="stroke:var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg></span><small>اليوم</small></li></ol>
+      <p class="streak"><span>سلسلتك</span><b class="num"><i>4</i><i aria-hidden="true">5</i></b><span>أيام</span></p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="plans"><h2>مجاني ولا برو؟</h2><p class="sub">أول 7 أيام كل شي مفتوح لك. بعدها تكمّل مجاني، أو تاخذ برو</p>
+  <div class="cmp">
+    <article class="free"><h3>مجاني</h3><div class="p">0 ريال</div><small>على طول</small><ul class="pp-get"><li>جلسات المذاكرة ومدينتك</li><li>مجتمعي والمنافسة مع ربعك</li><li>مهام وعادات بعدد محدود كل يوم</li><li>عدّاد واحد ومساحة وحدة</li><li>تجميدين لسلسلتك كل شهر</li></ul></article>
+    <article class="pro"><h3>برو</h3><div class="p">9.99 ريال في الشهر</div><small>أو 59.99 في السنة، أو 149.99 مرة وحدة مدى الحياة</small><ul class="pp-get"><li>مهام وعادات بلا حد، وتكرارها في أيامها</li><li>كل مباني مدينتك</li><li>تذكيرات المهام والتقويم والبحث</li><li>المزامنة بين أجهزتك</li><li>إحصائيات الشهر وساعات المذاكرة</li><li>5 تجميدات كل شهر</li><li>وفي الآيفون: قفل التطبيقات والودجت</li></ul><p class="foot">تشترك من داخل التطبيق في الآيفون</p></article>
+  </div>
+</section>
+<section class="sec"><h2>أسئلة تتكرر</h2>
+  <div class="faq"><details><summary>هل وتيرة مجاني؟</summary><p>إيه. أول 7 أيام كل المزايا مفتوحة، وبعدها يبقى مجاني بمزايا محدودة، وبرو يفتح الباقي</p></details><details><summary>على أي أجهزة يشتغل؟</summary><p>آيفون وآيباد، وماك بشريحة M1 أو أحدث، ولابتوب ويندوز. وأندرويد وهواوي قريباً</p></details><details><summary>هل تنتقل مهامي لجهاز ثاني؟</summary><p>إيه، مع برو أو في أول 7 أيام. ادخل بنفس حسابك في الجهاز الثاني وتلقاها</p></details><details><summary>وش تسوون ببياناتي؟</summary><p>ما عندنا إعلانات ولا تتبع. وتقدر تحذف حسابك وكل بياناته من داخل التطبيق متى ما بغيت. <a href="/privacy/">سياسة الخصوصية</a></p></details><details><summary>عندي سؤال ثاني</summary><p>راسلنا ونرد عليك: <a href="mailto:watiraapp@gmail.com" dir="ltr">watiraapp@gmail.com</a></p></details></div>
+</section>
+<section class="sec" id="get"><h2>وتيرة على كل أجهزتك</h2><div class="lk-lab"></div><div class="lk-list g2 g3"><a class="lk-row" data-for="ios" href="https://apps.apple.com/app/id6821022797" style="--c:#C99A4B"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="8.6" height="17" rx="2.2"/><path d="M7.4 17.6h1.8"/><rect x="14.6" y="8" width="5.6" height="12.5" rx="1.6"/></svg></span><span class="lk-tx"><b>آيفون وآيباد</b><small>من App Store</small></span><span class="lk-go">حمّل</span></a><a class="lk-row" data-for="mac" href="https://apps.apple.com/app/id6821022797" style="--c:#6B7A8F"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="10.5" rx="1.6"/><path d="M2 19h20"/></svg></span><span class="lk-tx"><b>ماك</b><small>بشريحة M1 أو أحدث</small></span><span class="lk-go">حمّل</span></a><a class="lk-row" data-for="desk" href="/app/" style="--c:#3F8F8C"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2 10.8 5v6.3H4zM13 4.7 20 3.6v7.7h-7zM4 12.9h6.8v6.2L4 18zM13 12.9h7v7.6l-7-1.1z"/></svg></span><span class="lk-tx"><b>لابتوب ويندوز</b><small>من Chrome أو Edge</small></span><span class="lk-go">افتح</span></a></div>
+  <div class="lk-lab">قريباً</div>
+  <div class="lk-list g2"><div class="lk-later" data-for="soon"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 16a6.5 6.5 0 0 1 13 0z"/><path d="M8.4 10.6 6.8 8M15.6 10.6l1.6-2.6"/><circle cx="9.6" cy="13.2" r=".6" fill="currentColor"/><circle cx="14.4" cy="13.2" r=".6" fill="currentColor"/></svg></span><span class="lk-tx"><b>أندرويد</b><small>Google Play</small></span><span class="lk-tag">قريباً</span></div><div class="lk-later"><span class="lk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg></span><span class="lk-tx"><b>هواوي</b><small>AppGallery</small></span><span class="lk-tag">قريباً</span></div></div></section>
+<div class="dock"><a class="pp-btn dl dl-ios" href="https://apps.apple.com/app/id6821022797">حمّل وتيرة من App Store</a><a class="pp-btn dl dl-mac" href="https://apps.apple.com/app/id6821022797">حمّل وتيرة للماك</a><a class="pp-btn dl dl-desk" href="/app/">ثبّت وتيرة على لابتوبك</a><a class="pp-btn dl dl-any" href="#get">حمّل وتيرة مجاناً</a></div>
 </main>
 <footer>
   <div><a href="/support/">الدعم</a><a href="/terms/">شروط الاستخدام</a><a href="/privacy/">سياسة الخصوصية</a><a href="mailto:watiraapp@gmail.com">راسلنا</a></div>
@@ -578,6 +357,6 @@ a.lk-free{text-decoration:none}
 </footer>
 </div>
 <script>(()=>{const b=document.querySelector('.mode'),r=document.documentElement;if(!b)return;b.addEventListener('click',()=>{const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=dark?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}})})();</script>
-<script>(()=>{const d=document.getElementById('try');if(!d)return;const say=d.querySelector('.say'),S=JSON.parse(d.dataset.say),n=d.querySelectorAll('.num i');const set=s=>{d.dataset.s=s;say.textContent=S[s];const five=s==1||s==2;n[0].setAttribute('aria-hidden',five);n[1].setAttribute('aria-hidden',!five)};d.querySelector('.task').addEventListener('click',()=>set(d.dataset.s==3?0:(+d.dataset.s+1)%3));d.querySelector('.later').addEventListener('click',()=>set(d.dataset.s==3?0:3));const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!calm){let t=[];const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();t=[setTimeout(()=>set(1),1200),setTimeout(()=>set(2),2700)]},{threshold:.6});o.observe(d);d.addEventListener('pointerdown',()=>{o.disconnect();t.forEach(clearTimeout)},{once:true})}const sk=document.querySelector('.sky');if(sk&&!calm&&matchMedia('(hover: hover) and (pointer: fine)').matches){let q=0;addEventListener('pointermove',e=>{if(q)return;q=requestAnimationFrame(()=>{q=0;sk.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));sk.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))})},{passive:true})}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}),late=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');late.unobserve(e.target)}}),{rootMargin:'0px 0px -35% 0px'});document.querySelectorAll('section').forEach(x=>(x.classList.contains('end')?late:io).observe(x));const L=[...document.querySelectorAll('.lines p')];if(L.length>1&&!calm){let k=0;setInterval(()=>{if(document.hidden)return;const o=L[k];o.classList.remove('on');o.classList.add('off');setTimeout(()=>o.classList.remove('off'),800);k=(k+1)%L.length;L[k].classList.add('on')},3400)}})();</script>
+<script>(()=>{const d=document.getElementById('try'),say=d.querySelector('.say'),S=JSON.parse(d.dataset.say),n=d.querySelectorAll('.num i');const set=s=>{d.dataset.s=s;say.textContent=S[s];const five=s==1||s==2;n[0].setAttribute('aria-hidden',five);n[1].setAttribute('aria-hidden',!five)};d.querySelector('.task').addEventListener('click',()=>set(d.dataset.s==3?0:(+d.dataset.s+1)%3));d.querySelector('.later').addEventListener('click',()=>set(d.dataset.s==3?0:3));const k=document.querySelector('.dock'),seen=new Set(),o=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));k.classList.toggle('on',!seen.size&&scrollY>300)});['.top','#get','footer'].forEach(q=>o.observe(document.querySelector(q)))})();</script>
 </body>
 </html>
